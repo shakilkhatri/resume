@@ -1,6 +1,7 @@
+from pathlib import Path
 from playwright.sync_api import sync_playwright
 
-url = "https://shakil-khatri-resume.vercel.app/"
+url = Path(__file__).with_name("index.html").resolve().as_uri()
 pdf_path = "Resume - Shakil Khatri.pdf"
 paper_size = "A4"
 scale = 0.6
